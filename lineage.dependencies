@@ -1,7 +1,7 @@
 [
     {
-        "repository": "android_device_samsung_slsi_sepolicy",
-        "target_path": "device/samsung_slsi/sepolicy"
+        "repository": "android_kernel_samsung_r5q",
+        "target_path": "kernel_samsung_r5q"
     },
     {
         "repository": "android_hardware_samsung",
